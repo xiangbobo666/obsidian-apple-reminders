@@ -1,0 +1,23 @@
+{
+  "name": "obsidian-apple-reminders-sync",
+  "version": "1.0.0",
+  "description": "Minimalist real-time bidirectional sync between Obsidian Markdown tasks and Apple Reminders via native macOS EventKit.",
+  "main": "main.js",
+  "scripts": {
+    "build:swift": "swiftc -O -parse-as-library -target arm64-apple-macosx14.0 -framework EventKit -framework Foundation -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __info_plist -Xlinker swift/Info.plist swift/main.swift -o reminders-helper && codesign --force --sign - reminders-helper",
+    "build:ts": "node esbuild.config.mjs production",
+    "build": "npm run build:swift && npm run build:ts",
+    "deploy": "bash scripts/deploy.sh",
+    "dev": "node esbuild.config.mjs",
+    "typecheck": "tsc -noEmit -skipLibCheck"
+  },
+  "devDependencies": {
+    "@codemirror/state": "^6.4.1",
+    "@codemirror/view": "^6.26.3",
+    "@types/node": "^22.0.0",
+    "builtin-modules": "^4.0.0",
+    "esbuild": "^0.24.0",
+    "obsidian": "^1.7.2",
+    "typescript": "^5.6.3"
+  }
+}

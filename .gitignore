@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+main.js
+reminders-helper
+
+# Local runtime & deploy config
+data.json
+.deploy.local
+.env
+.DS_Store

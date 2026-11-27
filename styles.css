@@ -1,0 +1,272 @@
+/* Apple Reminders Sync — Minimalist Apple-inspired styles */
+
+/* Inline pills in Live Preview & Reading View */
+.ars-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 1px 7px;
+  margin: 0 2px;
+  border-radius: 999px;
+  font-size: 0.8em;
+  line-height: 1.45;
+  vertical-align: baseline;
+  cursor: pointer;
+  user-select: none;
+  transition: filter 0.12s ease, transform 0.12s ease;
+  font-variant-numeric: tabular-nums;
+}
+
+.ars-pill:hover {
+  filter: brightness(0.94);
+}
+
+.ars-pill-icon {
+  font-size: 0.92em;
+  line-height: 1;
+}
+
+.ars-pill-remind {
+  background: rgba(0, 122, 255, 0.12);
+  color: var(--text-accent, #007aff);
+  border: 1px solid rgba(0, 122, 255, 0.22);
+}
+
+.ars-pill-end {
+  background: rgba(255, 149, 0, 0.12);
+  color: #c77400;
+  border: 1px solid rgba(255, 149, 0, 0.24);
+}
+
+.theme-dark .ars-pill-end {
+  color: #ffb340;
+}
+
+.ars-pill-created {
+  background: var(--background-modifier-hover);
+  color: var(--text-muted);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.ars-pill-done {
+  background: rgba(52, 199, 89, 0.14);
+  color: #248a3d;
+  border: 1px solid rgba(52, 199, 89, 0.28);
+}
+
+.theme-dark .ars-pill-done {
+  color: #30d158;
+}
+
+.ars-pill-overdue {
+  background: rgba(255, 59, 48, 0.13) !important;
+  color: #d70015 !important;
+  border-color: rgba(255, 59, 48, 0.3) !important;
+}
+
+.theme-dark .ars-pill-overdue {
+  color: #ff6961 !important;
+}
+
+.ars-pill-note {
+  background: transparent;
+  color: var(--text-muted);
+  padding: 1px 4px;
+  border: 1px solid transparent;
+  opacity: 0.72;
+}
+
+.ars-pill-note:hover {
+  opacity: 1;
+  background: var(--background-modifier-hover);
+}
+
+.ars-pill-warn {
+  color: #d70015;
+  opacity: 1;
+}
+
+/* Status bar */
+.ars-status-bar {
+  cursor: pointer;
+}
+
+/* Modal */
+.ars-modal {
+  max-width: 460px;
+  width: 92vw;
+}
+
+.ars-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.ars-modal-title {
+  margin: 0;
+  font-size: 1.08em;
+  font-weight: 600;
+}
+
+.ars-badge-warn {
+  font-size: 0.75em;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(255, 149, 0, 0.15);
+  color: #c77400;
+}
+
+.ars-field {
+  margin-bottom: 13px;
+}
+
+.ars-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+  flex-wrap: wrap;
+}
+
+.ars-label-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.ars-label {
+  display: block;
+  font-size: 0.85em;
+  font-weight: 500;
+  color: var(--text-normal);
+  margin-bottom: 5px;
+}
+
+.ars-label-row .ars-label {
+  margin-bottom: 0;
+}
+
+.ars-hint {
+  font-size: 0.74em;
+  color: var(--text-faint);
+}
+
+.ars-chips {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.ars-chip {
+  font-size: 0.74em;
+  padding: 2px 7px;
+  height: auto;
+  line-height: 1.4;
+  border-radius: 999px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  color: var(--text-normal);
+  cursor: pointer;
+}
+
+.ars-chip:hover {
+  background: var(--background-modifier-hover);
+}
+
+.ars-chip-muted {
+  color: var(--text-muted);
+}
+
+.ars-input {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 0.92em;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  color: var(--text-normal);
+}
+
+.ars-input:focus {
+  border-color: var(--interactive-accent);
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(var(--interactive-accent-rgb), 0.16);
+}
+
+.ars-textarea {
+  resize: vertical;
+  min-height: 64px;
+  font-family: inherit;
+}
+
+.ars-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 8px 10px;
+  margin: 10px 0 4px;
+  border-radius: 6px;
+  background: var(--background-secondary);
+  font-size: 0.8em;
+  color: var(--text-muted);
+}
+
+.ars-meta-done {
+  color: #248a3d;
+}
+
+.theme-dark .ars-meta-done {
+  color: #30d158;
+}
+
+.ars-modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.ars-footer-right {
+  display: flex;
+  gap: 8px;
+}
+
+.ars-btn {
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 0.88em;
+  cursor: pointer;
+}
+
+.ars-btn-danger {
+  color: #d70015;
+  background: rgba(255, 59, 48, 0.1);
+  border: 1px solid rgba(255, 59, 48, 0.25);
+}
+
+.theme-dark .ars-btn-danger {
+  color: #ff6961;
+}
+
+/* Settings */
+.ars-settings-status {
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  margin-bottom: 16px;
+  font-size: 0.9em;
+}
+
+.ars-settings-hint {
+  margin-top: 6px;
+  font-size: 0.85em;
+  color: var(--text-muted);
+}

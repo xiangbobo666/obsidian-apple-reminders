@@ -1,0 +1,9 @@
+{
+  "id": "apple-reminders-sync",
+  "name": "Apple Reminders Sync",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "极简、实时双向同步 Obsidian 笔记任务与 macOS 苹果提醒事项（基于原生 EventKit，零轮询）。",
+  "author": "Custom Built",
+  "isDesktopOnly": true
+}

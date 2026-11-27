@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>local.obsidian.apple-reminders-helper</string>
+    <key>CFBundleName</key>
+    <string>ObsidianRemindersHelper</string>
+    <key>CFBundleVersion</key>
+    <string>1.0.0</string>
+    <key>NSRemindersFullAccessUsageDescription</key>
+    <string>用于与 Obsidian 笔记实时双向同步苹果提醒事项。</string>
+    <key>NSRemindersUsageDescription</key>
+    <string>用于与 Obsidian 笔记实时双向同步苹果提醒事项。</string>
+</dict>
+</plist>
